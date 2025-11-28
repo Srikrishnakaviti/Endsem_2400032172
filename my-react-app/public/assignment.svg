@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#f9f9fb"/>
+      <stop offset="1" stop-color="#eef6ff"/>
+    </linearGradient>
+    <style>
+      .paper{fill:url(#g);stroke:#ddd;stroke-width:2;}
+      .title{font:36px system-ui, Arial, sans-serif; fill:#222}
+      .subtitle{font:18px system-ui, Arial, sans-serif; fill:#444}
+      .bullet{font:16px system-ui, Arial, sans-serif; fill:#333}
+      .hint{font:14px system-ui, Arial, sans-serif; fill:#666}
+    </style>
+  </defs>
+
+  <rect x="16" y="16" width="1168" height="768" rx="10" class="paper"/>
+
+  <text x="56" y="80" class="title">Question — Student Marks Table</text>
+  <text x="56" y="116" class="subtitle">You are displaying students' marks for different subjects.</text>
+
+  <text x="80" y="170" class="bullet">• Show marks in a table with sortable columns (ascending/descending).</text>
+  <text x="80" y="205" class="bullet">• Allow filtering by subject or score range.</text>
+  <text x="80" y="240" class="bullet">• Update the table dynamically based on user input.</text>
+
+  <g transform="translate(56,300)">
+    <rect x="0" y="0" width="480" height="220" rx="8" fill="#fff" stroke="#e6eef8"/>
+    <text x="18" y="36" class="subtitle">Sample table preview</text>
+    <text x="18" y="72" class="bullet">Name &nbsp;&nbsp; Subject &nbsp;&nbsp; Score</text>
+    <text x="18" y="104" class="bullet">Alice &nbsp;&nbsp; Math &nbsp;&nbsp; 88</text>
+    <text x="18" y="136" class="bullet">Bob &nbsp;&nbsp; Science &nbsp;&nbsp; 74</text>
+    <text x="18" y="168" class="bullet">Charlie &nbsp;&nbsp; English &nbsp;&nbsp; 92</text>
+  </g>
+
+  <text x="56" y="560" class="hint">(This is a generated preview image. To use your photo, place it in <tspan font-family="monospace">public/assignment.png</tspan>.)</text>
+
+</svg>
